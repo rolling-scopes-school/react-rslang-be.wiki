@@ -1,5 +1,3 @@
-# Создание mongodb в Mongo Atlas
-
 1. Создайте аккаунт в  [MongoDB Atlas](https://www.mongodb.com/cloud/atlas)
 
 2. Выберите пробный бесплатный план:  
