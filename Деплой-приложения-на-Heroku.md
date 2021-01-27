@@ -26,7 +26,7 @@
 10. Нажмите "Reveal Config Vars" чтобы задать переменные окружения:  
 ![heroku-env](screens/heroku-env.png)
 
-11. Задайте переменные `MONGO_CONNECTION_STRING`, `JWT_SECRET_KEY`, `JWT_REFRESH_SECRET_KEY`:  
+11. Задайте переменные `MONGO_CONNECTION_STRING`, `JWT_SECRET_KEY`, `JWT_REFRESH_SECRET_KEY`. (Значение `MONGO_CONNECTION_STRING` будет равным вашей строке подключения из кластера Mongo Atlas):  
 ![heroku-vars](screens/heroku-vars.png)
 
 12. Нажмите "Open app" в верхнем правом углу страницы. Вы должны увидеть надпись "Unauthorized". При переходе на адрес `/doc`, вы должны увидеть swagger-документацию вашего API.
