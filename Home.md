@@ -1,4 +1,4 @@
-# Welcome to the LearnWords-react backend wiki!
+# ReactLearnWords wiki
 
 ## Деплой приложения
 #### Для того, чтобы развернуть ваше приложение на Heroku выполните следующие шаги:
