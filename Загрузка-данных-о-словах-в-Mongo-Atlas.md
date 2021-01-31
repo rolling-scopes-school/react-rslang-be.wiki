@@ -2,7 +2,7 @@
     * [перейдите по ссылке](https://raw.githubusercontent.com/rolling-scopes-school/-LearnWords-react/main/words/words.json)
     * Нажмите правую кнопку мыши и выберите пункт "Сохранить как" 
 
-2. Для загрузки данных в нашу облачную базу данных нам понидобится приложение "MongoDB Compass".
+2. Для загрузки данных в нашу облачную базу данных нам понадобится приложение "MongoDB Compass".
 
 3. Перейдите на [страницу загрузки приложения](https://www.mongodb.com/try/download/compass).
 
