@@ -24,12 +24,13 @@
 
 10. Нажмите "Add IP Address".
 
-11. В появившемся меню нажмите "ALLOW ACCESS FROM ANYWHERE":  
+11. В появившемся меню нажмите "ALLOW ACCESS FROM ANYWHERE" (обратите внимание, что данный вариант мы будем использовать только в учебных целях, так как он не безопасен!):  
 ![create free cluster](screens/mongo-ip.png)
 
 12. Вернитесь в раздел Clusters.
 
-13. Нажмите "Connect" в меню вашего кластера
+13. Нажмите "Connect" в меню вашего кластера:  
+![connect to cluster](screens/mongo-connect.png)
 
 14. В появившемся меню выберите "Connect your application" и скопируйте вашу строку подключения:  
 ![create free cluster](screens/mongo-connection.png)
